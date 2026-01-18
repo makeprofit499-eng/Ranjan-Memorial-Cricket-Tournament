@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Scores – LPL 2026 Rajapur</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🏏 LPL 2026 – Rajapur</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="live-scores.html">Live Scores</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="live-scoreboard">
+    <h2>Live Scoreboard</h2>
+    <div class="match">
+      <h3>Rajapur Warriors vs Coastal Kings</h3>
+      <p><strong>Rajapur Warriors:</strong> <span id="score1">120/3 (15.2)</span></p>
+      <p><strong>Coastal Kings:</strong> <span id="score2">--</span></p>
+      <button onclick="updateScore()">Update Score</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Local Premier League – Rajapur Edition</p>
+  </footer>
+
+  <script>
+    function updateScore() {
+      const newScore1 = prompt("Enter new score for Rajapur Warriors:");
+      const newScore2 = prompt("Enter new score for Coastal Kings:");
+      if (newScore1) document.getElementById("score1").textContent = newScore1;
+      if (newScore2) document.getElementById("score2").textContent = newScore2;
+    }
+  </script>
+</body>
+</html>
